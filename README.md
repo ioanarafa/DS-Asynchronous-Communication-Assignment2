@@ -1,10 +1,6 @@
 # Distributed Systems – Assignment 2 (2025–2026)
 ## Asynchronous Communication – Monitoring Microservice (RabbitMQ)
 
-**Student:** Rafa Ioana (30243)  
-**Repository:** ds2025_30243_rafa_ioana_assignment_2 (branch: assignment2)
-
----
 
 ## 1. Overview
 
